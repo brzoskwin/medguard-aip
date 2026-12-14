@@ -1,0 +1,11 @@
+drug_id,ingredient,therapeutic_class,is_critical_care,unit_cost_usd
+DRUG-EPI,epinephrine,Emergency vasopressor,1,85.00
+DRUG-HEP,heparin,Anticoagulant,1,22.00
+DRUG-INS,insulin,Antidiabetic,1,48.00
+DRUG-MET,metformin,Antidiabetic,0,12.50
+DRUG-SEM,semaglutide,GLP-1 agonist,0,140.00
+DRUG-LIS,lisinopril,ACE inhibitor,0,9.00
+DRUG-ATO,atorvastatin,Statin,0,11.00
+DRUG-VAL,valsartan,ARB,0,14.00
+DRUG-RAN,ranitidine,H2 blocker,0,8.00
+DRUG-AMO,amoxicillin,Antibiotic,0,10.00
